@@ -1,0 +1,12 @@
+{
+  "_note": "Blind label -> model, shuffled independently per prompt. The grader never saw this file.",
+  "fox_v1":  {"A": "krea2",  "B": "zimage", "C": "qwen"},
+  "horn":    {"A": "zimage", "B": "qwen",   "C": "krea2"},
+  "fox_v2":  {"A": "zimage", "B": "krea2",  "C": "qwen"},
+  "falcon":  {"A": "zimage", "B": "krea2",  "C": "qwen"},
+  "griffon": {"A": "qwen",   "B": "zimage", "C": "krea2"},
+  "spider":  {"A": "krea2",  "B": "zimage", "C": "qwen"},
+  "giant":   {"A": "zimage", "B": "krea2",  "C": "qwen"},
+  "mammoth": {"A": "zimage", "B": "krea2",  "C": "qwen"},
+  "human":   {"A": "zimage", "B": "qwen",   "C": "krea2"}
+}

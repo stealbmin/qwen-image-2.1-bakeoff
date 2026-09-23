@@ -1,0 +1,47 @@
+{
+  "fox_v1": {
+    "width": 1408,
+    "height": 1216,
+    "prompt": "A sharp, clean, high-resolution color photograph of a fox sitting upright on snow, forelegs straight, its enormous bushy tail curled up alongside its body and standing nearly as tall as the fox itself. Its fur is silver-grey throughout. Large pointed ears stand upright, the muzzle is slender and pointed, and dark markings ring the eyes. Four feet long. Full body in frame. Photorealism, professional photography, high clarity, well-lit."
+  },
+  "horn": {
+    "width": 1408,
+    "height": 1216,
+    "prompt": "A sharp, clean, high-resolution color photograph of a large hare sitting alert on bare earth, its fur an even lemon yellow over the whole animal, each hair a single flat colour from root to tip with no darker bands or speckling anywhere in the coat. One straight black horn grows from the middle of its forehead and points forward over its nose. Long ears upright, long hind legs folded, soft furred paws. Photorealism, professional photography, high clarity, well-lit."
+  },
+  "fox_v2": {
+    "width": 1408,
+    "height": 1216,
+    "prompt": "A sharp, clean, high-resolution color photograph of a fox sitting upright on bare grey rock, forelegs straight, its enormous bushy tail curled up alongside its body and standing nearly as tall as the fox itself. Its coat is the brushed silver-grey of tarnished pewter, darker along the spine and paler at the throat, with black guard hairs through the tail. Large pointed ears stand upright and the muzzle is long and slender. Full body in frame. Photorealism, professional photography, high clarity, well-lit."
+  },
+  "falcon": {
+    "width": 1408,
+    "height": 1216,
+    "prompt": "A sharp, clean, high-resolution color photograph of a wild bird of prey perched upright on a rock in open country, head turned in profile, wings folded close, a short sharply hooked grey bill, a dark mark running down from the eye, a heavily streaked and spotted cream breast, and bare scaled yellow legs completely clean and unmarked down to the toes, gripping the stone with black claws. Full body in frame. Photorealism, professional photography, high clarity, well-lit."
+  },
+  "griffon": {
+    "width": 1216,
+    "height": 1408,
+    "prompt": "A full body side view photo of a winged lion with an eagle's head, the griffin of Greek mythology. The animal has the body of a lion, covered in short tawny fur, with a deep chest, muscular lion hindquarters, and a long tufted lion's tail. Its head is an eagle's, with a hooked beak and two dark tufted ear crests, and feathers cover its head and neck down onto its shoulders. Its front legs are scaled eagle legs with talons and its back legs are a lion's legs with heavy paws. Large feathered wings are folded against its back. It crouches low on rocky ground. Daylight. Photorealistic, sharp, high detail."
+  },
+  "spider": {
+    "width": 1216,
+    "height": 1408,
+    "prompt": "A sharp, clean photograph of a gigantic black tarantula in a web across a cave mouth. The spider is nine feet across. It has the ordinary body plan of a common tarantula, unchanged, just enormous. Its abdomen is fat and hairy. It has a cluster of shiny black eyes and two thick curved fangs. It is glossy black with dull grey markings. The web strands are as thick as rope. Shot from far back with a normal lens. Full body, side view. Dim daylight. Photorealism, professional photography, high clarity, well-lit."
+  },
+  "giant": {
+    "width": 1216,
+    "height": 1408,
+    "prompt": "A gritty, unedited 35mm documentary photograph of a mountain giant, fourteen feet tall. His head is SMALL compared to his enormous body - his body is about eight and a half head-lengths tall, not the seven of a normal man. He is fat and heavy, not muscular. Big soft round belly hanging over his belt, soft smooth skin with no muscle definition, thick heavy limbs, enormous hands and feet. Light reddish-brown skin. He wears a rough hide loincloth on a wide leather belt, bare chest. He holds a club made from a whole uprooted tree, its knotted root end resting on the ground beside him. In his other hand, held down at his side, he grips a rough grey boulder the size of a beer keg, his fingers curled over its top, all five fingers clearly separated. He is a young warlord in his prime, about thirty years old, hard-faced and alert. Standing still, full body. The camera sits on the ground far back and level, the horizon line crossing behind his knees, no upward tilt. Bare rocky mountainside, overcast flat daylight. Color photograph, muddy natural colors. Kodak Portra 800, heavy natural grain."
+  },
+  "mammoth": {
+    "width": 1408,
+    "height": 1216,
+    "prompt": "A sharp, clean, high-resolution color photograph of a woolly mammoth standing side-on on cold open steppe. Its ears are very small and lie flat against the sides of its head, almost buried in the hair. Long shaggy red-brown hair hangs from its flanks and belly. The skull is high and domed, the shoulders rise in a steep hump, and very long ivory tusks sweep out and curve back inward. Twelve feet tall at the shoulder. Full body in profile. Photorealism, professional photography, high clarity, well-lit."
+  },
+  "human": {
+    "width": 1216,
+    "height": 1408,
+    "prompt": "A sharp, clean, high-resolution color photograph of a weathered old fisherman in his seventies mending a fishing net on a wooden dock, seen from the waist up in three-quarter view. His face has deep wrinkles, visible pores and sun-browned skin with age spots, and a short grey stubble beard. He wears a faded navy wool sweater with loose threads at the cuffs. His hands hold the net, knuckles swollen. Overcast daylight. Photorealism, professional photography, high clarity, well-lit."
+  }
+}
